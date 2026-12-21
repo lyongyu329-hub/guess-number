@@ -39,6 +39,10 @@ while used < LIMIT:
   except ValueError:
     print("这不是整数，这次不算，请重新输入。")
     continue
+
+  if guess == 0:
+        print("已退出。")
+        break
   
   used +=1
 
@@ -53,7 +57,6 @@ while used < LIMIT:
         print("新纪录！")
     else:
         print(f"历史最好成绩是 {best} 次")
-    break
     break
 else:
   print(f"{LIMIT}机会用完了，答案是{answer}")  
