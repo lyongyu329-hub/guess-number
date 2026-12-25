@@ -1,3 +1,6 @@
 __pycache__/
 .vscode/
 scores.json
+.coverage
+htmlcov/
+.pytest_cache/
